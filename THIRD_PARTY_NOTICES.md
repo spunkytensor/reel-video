@@ -26,7 +26,7 @@ The application bundles fonts from
 
 ## Native media components in the container
 
-The runtime builds [FFmpeg 9.0.2](https://ffmpeg.org/) with GPL and version-3
+The runtime builds [FFmpeg 9.1](https://ffmpeg.org/) with GPL and version-3
 support and links Wolfi's [x264](https://www.videolan.org/developers/x264.html)
 (`2025.06.08-r7`, GPL-2.0-or-later). This FFmpeg build is GPL-3.0-or-later,
 not Apache-2.0. [PyAV 18.1.0](https://github.com/PyAV-Org/PyAV) is BSD-3-Clause

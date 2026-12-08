@@ -45,11 +45,11 @@ else:
             ("py3-pip-wheel", "26.2.2-r2"),
             ("pip", "26.2.2"),
             ("zlib", "1.3.2.1_rc20260601-r0"),
-            ("ffmpeg", "9.0.2"),
+            ("ffmpeg", "9.1"),
         }
     )
     ffmpeg_versions = {p["version"] for p in packages if p["name"] == "ffmpeg"}
-    assert ffmpeg_versions == {"9.0.2"}, f"Unexpected FFmpeg copies: {ffmpeg_versions}"
+    assert ffmpeg_versions == {"9.1"}, f"Unexpected FFmpeg copies: {ffmpeg_versions}"
 
 missing = expected - installed
 if missing:
