@@ -73,7 +73,7 @@ RUN ldconfig && python3.12 -m venv /opt/venv \
 WORKDIR /app
 
 COPY requirements.txt ./
-# av==18.1.0 is already satisfied by our source-built wheel. Never replace it
+# av==19.0.2 is already satisfied by our source-built wheel. Never replace it
 # with PyPI's same-version wheel, which embeds the old FFmpeg libraries.
 RUN python -m pip install --no-cache-dir --requirement requirements.txt
 

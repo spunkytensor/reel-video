@@ -11,8 +11,8 @@ fetch() {
 }
 fetch https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz -o /sources/ffmpeg-9.1.tar.xz
 echo '1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433  /sources/ffmpeg-9.1.tar.xz' | sha256sum -c -
-fetch https://files.pythonhosted.org/packages/8d/f4/f22114d30d3435e38c6af2b4870f37b864403dca6ae7af747a289ce0a18e/av-18.1.0.tar.gz -o /sources/av-18.1.0.tar.gz
-echo '47bfc286e1bc9de7ab4681fc2b575cd2460a66919d31ffe1bd5aa54fae531a28  /sources/av-18.1.0.tar.gz' | sha256sum -c -
+fetch https://files.pythonhosted.org/packages/23/01/76b6bf563fe907597cf58f10d10168e93fe588b6db9f2658db87e87efa7e/av-19.0.2.tar.gz -o /sources/av-19.0.2.tar.gz
+echo 'bebbc52598886480f4d861c575dc2b020785d6c04e1308680ddcc545e1b94c66  /sources/av-19.0.2.tar.gz' | sha256sum -c -
 
 # Corresponding source and immutable packaging recipe for Wolfi's x264 library.
 # The upstream GitLab archive endpoint challenges non-browser build clients.
@@ -45,4 +45,4 @@ python3.12 -m venv /build/venv
 # A source build is essential: PyAV wheels bundle a different FFmpeg ABI.
 PKG_CONFIG_PATH=/usr/local/lib/pkgconfig /build/venv/bin/python -m pip wheel \
     --no-cache-dir --no-build-isolation --no-deps \
-    --wheel-dir /wheels /sources/av-18.1.0.tar.gz
+    --wheel-dir /wheels /sources/av-19.0.2.tar.gz

@@ -143,7 +143,7 @@ def test_python_tarfile_hardlink_to_symlink_is_not_relocated(tmp_path):
 
 
 def test_source_built_pyav_uses_patched_ffmpeg():
-    assert av.__version__ == "18.1.0"
+    assert av.__version__ == "19.0.2"
     assert av.library_versions["libavcodec"] == (63, 24, 100)
     assert not (Path(av.__file__).parent.parent / "av.libs").exists()
     version = subprocess.check_output(["ffmpeg", "-version"], text=True)

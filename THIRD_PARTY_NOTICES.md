@@ -29,7 +29,7 @@ The application bundles fonts from
 The runtime builds [FFmpeg 9.1](https://ffmpeg.org/) with GPL and version-3
 support and links Wolfi's [x264](https://www.videolan.org/developers/x264.html)
 (`2025.06.08-r7`, GPL-2.0-or-later). This FFmpeg build is GPL-3.0-or-later,
-not Apache-2.0. [PyAV 18.1.0](https://github.com/PyAV-Org/PyAV) is BSD-3-Clause
+not Apache-2.0. [PyAV 19.0.2](https://github.com/PyAV-Org/PyAV) is BSD-3-Clause
 and is built from source against those shared libraries. Preserve the applicable
 GPL obligations when redistributing these linked media components.
 
